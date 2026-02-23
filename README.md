@@ -4,8 +4,8 @@ This repository contains a collection of mini-projects developed during my Embed
 
 ##  Project List
 
-| Project Name | Status |
-| :--- | :---: |
+| Project Name | 
+| :--- | 
 | **Traffic Light System** | 
 | **PC to MCU Serial LED Control** |
 | **Sensor Data on OLED Display** |
